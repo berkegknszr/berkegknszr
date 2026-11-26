@@ -2,7 +2,7 @@
 
 AI automation and full-stack engineer based in Ankara (UTC+3). I build production software end to end: LLM agents and voice assistants, Shopify apps on Cloudflare Workers, and Python ML pipelines.
 
-**Open to remote contract work** in AI engineering, automation and full-stack development · berke@sezerlabs.com · [sezerlabs.com](https://sezerlabs.com)
+**Open to remote contract work** in AI engineering, automation and full-stack development · berke@sezerlabs.com · [Portfolio](https://berke.sezerlabs.com) · [sezerlabs.com](https://sezerlabs.com)
 
 #### Selected work
 
